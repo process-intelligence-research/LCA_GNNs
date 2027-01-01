@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "LCA_GNNs: environmental impacts prediction using graph neural networks"
+type: software
+authors:
+  - family-names: Gao
+    given-names: Qinghe
+  - family-names: Schulze Balhorn
+    given-names: Lukas
+  - family-names: Laera
+    given-names: Alessandro
+  - family-names: Meys
+    given-names: Raoul
+  - family-names: Goßen
+    given-names: Jonas
+  - family-names: Weber
+    given-names: Jana M.
+  - family-names: Wernet
+    given-names: Gregor
+  - family-names: Schweidtmann
+    given-names: Artur M.
+license: AGPL-3.0-only
+repository-code: "https://github.com/process-intelligence-research/LCA_GNNs"
+keywords:
+  - life cycle assessment
+  - graph neural networks
+  - molecular property prediction
+  - sustainability
+preferred-citation:
+  type: article
+  title: "Environmental impacts prediction using graph neural networks on molecular graphs"
+  authors:
+    - family-names: Gao
+      given-names: Qinghe
+    - family-names: Schulze Balhorn
+      given-names: Lukas
+    - family-names: Laera
+      given-names: Alessandro
+    - family-names: Meys
+      given-names: Raoul
+    - family-names: Goßen
+      given-names: Jonas
+    - family-names: Weber
+      given-names: Jana M.
+    - family-names: Wernet
+      given-names: Gregor
+    - family-names: Schweidtmann
+      given-names: Artur M.
+  journal: "Computers & Chemical Engineering"
+  volume: 204
+  start: 109362
+  year: 2026
+  doi: 10.1016/j.compchemeng.2025.109362

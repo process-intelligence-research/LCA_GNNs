@@ -22,6 +22,6 @@ tqdm
 wandb
 fastapi
 uvicorn
-ruff
+ruff==0.15.18
 pyright
 pytest
