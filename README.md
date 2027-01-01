@@ -30,6 +30,7 @@ A machine learning framework for predicting environmental impacts from molecular
 - [Configuration](#configuration)
 - [Requirements](#requirements)
 - [Contributing](#contributing)
+- [Citation](#citation)
 - [License & Contact](#license--contact)
 - [Contributors](#contributors)
 
@@ -374,6 +375,22 @@ We welcome contributions! Please follow these guidelines:
 - **Documentation**: Update README.md and docstrings
 
 The CI pipeline will automatically run all quality checks on pull requests.
+
+## Citation
+
+If you use this repository, please cite our [paper](https://doi.org/10.1016/j.compchemeng.2025.109362):
+
+```bibtex
+@article{gao2026environmental,
+  title={Environmental impacts prediction using graph neural networks on molecular graphs},
+  author={Gao, Qinghe and Schulze Balhorn, Lukas and Laera, Alessandro and Meys, Raoul and Go{\ss}en, Jonas and Weber, Jana M. and Wernet, Gregor and Schweidtmann, Artur M.},
+  journal={Computers \& Chemical Engineering},
+  volume={204},
+  pages={109362},
+  year={2026},
+  doi={10.1016/j.compchemeng.2025.109362}
+}
+```
 
 ## License & Contact
 
